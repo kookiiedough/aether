@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AETHER — Automated Expert Report Generator</title>
+    <meta name="description"
+        content="Transform any topic into a comprehensive 5000+ word expert report with stunning visual design in minutes.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-background"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                <span class="gradient-text">AETHER</span>
+            </h1>
+            <p class="hero-subtitle">Automated Expertise & Transcendent Heuristic Engagement Renderer</p>
+            <p class="hero-description">
+                Transform any topic into a comprehensive, credential-backed expert report with stunning visual design.
+                5000+ words of analysis, delivered in minutes.
+            </p>
+        </div>
+    </header>
+
+    <!-- Main Application -->
+    <main class="container main-content">
+        <!-- Input Section -->
+        <section class="input-section glass-card">
+            <h2>Generate Your Expert Report</h2>
+            <form id="reportForm" class="report-form">
+                <div class="form-group">
+                    <label for="topicInput">What topic would you like explored?</label>
+                    <input type="text" id="topicInput" name="topic"
+                        placeholder="e.g., The Future of Quantum Battery Technology" required minlength="3"
+                        maxlength="500" autocomplete="off">
+                    <div class="input-hint">
+                        Enter any topic. The system will summon an elite domain expert to analyze it comprehensively.
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary" id="generateBtn">
+                    <span class="btn-text">Generate Report</span>
+                    <span class="btn-icon">→</span>
+                </button>
+            </form>
+        </section>
+
+        <!-- Progress Section -->
+        <section id="progressSection" class="progress-section" style="display: none;">
+            <div class="glass-card progress-card">
+                <h3>Generating Your Report</h3>
+
+                <div class="progress-bar-container">
+                    <div class="progress-bar" id="progressBar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-text" id="progressText">0%</div>
+                </div>
+
+                <p class="progress-status" id="progressStatus">Initializing...</p>
+
+                <div class="progress-stages">
+                    <div class="stage" id="stage-1">
+                        <div class="stage-icon">📝</div>
+                        <div class="stage-label">Persona Invocation</div>
+                    </div>
+                    <div class="stage" id="stage-2">
+                        <div class="stage-icon">🧠</div>
+                        <div class="stage-label">Synthesis</div>
+                    </div>
+                    <div class="stage" id="stage-3">
+                        <div class="stage-icon">🎨</div>
+                        <div class="stage-label">Visual Alchemy</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section id="resultsSection" class="results-section" style="display: none;">
+            <div class="glass-card results-card">
+                <div class="success-icon">✓</div>
+                <h3>Report Complete!</h3>
+                <p class="results-message" id="resultsMessage">Your expert analysis is ready for download.</p>
+
+                <div class="results-actions">
+                    <a href="#" id="downloadBtn" class="btn-primary" download>
+                        <span class="btn-text">Download PDF</span>
+                        <span class="btn-icon">↓</span>
+                    </a>
+                    <button type="button" id="newReportBtn" class="btn-secondary">
+                        Generate Another Report
+                    </button>
+                </div>
+
+                <div class="report-metadata" id="reportMetadata"></div>
+            </div>
+        </section>
+
+        <!-- Error Section -->
+        <section id="errorSection" class="error-section" style="display: none;">
+            <div class="glass-card error-card">
+                <div class="error-icon">⚠</div>
+                <h3>Generation Failed</h3>
+                <p class="error-message" id="errorMessage">An error occurred during generation.</p>
+
+                <button type="button" id="retryBtn" class="btn-secondary">
+                    Try Again
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">The Three-Layer System</h2>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎭</div>
+                    <h3>Persona Forge</h3>
+                    <p>Ritually summons elite domain experts with authentic credentials and deep knowledge. Each report
+                        is authored by a synthesized authority figure specific to your topic.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">⚗️</div>
+                    <h3>Synthesis Engine</h3>
+                    <p>Analyzes 5000+ word reports to extract hierarchical structure, key insights, and quotable genius.
+                        NLP-powered rhetorical architecture parsing.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">🎨</div>
+                    <h3>Visual Alchemy</h3>
+                    <p>Algorithmic art direction that transforms textual wisdom into stunning graphic reports.
+                        Topic-aware color palettes, elegant typography, integrated diagrams.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>AETHER v1.0 "Stylus" — Built by the Automated Genius Factory</p>
+            <p class="footer-tagline">When language models meet visual intelligence</p>
+        </div>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
